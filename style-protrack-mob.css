@@ -102,7 +102,7 @@ background-image: url("tech4.gif");}
 .middlepro1-container {
 display:block;
 grid-template-columns: 1fr 1fr;
-height: 50vh;
+height: 60vh;
 padding: 2rem calc((100vw - 1300px) / 2);}
      
 .middlebar1 {
